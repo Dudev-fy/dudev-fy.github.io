@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Eduardo Batista Santos 83066 -->
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eduardo Batista Santos | Portfolio | Sample Hero Block Layout 1</title>
+    <meta name="description" content="Gallery of hero block layouts.">
+
+    <!-- Preload the hero image so it appears as soon as possible -->
+    <link rel="preload" as="image" href="assets/img/duotone.jpg">
+
+      <link rel="stylesheet" href="assets/hero.css">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <style>
+
+        /* Match the sans-serif version in the supplied reference screenshot. */
+        header h1, header h2 { font-family: 'Roboto', Arial, sans-serif; }
+        header h1 { font-weight: 700; letter-spacing: -1px; }
+        header h2 { font-weight: 400; letter-spacing: -0.4px; }
+
+
+    </style>
+
+
+	<!-- Google Fonts -->
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
+
+
+</head>
+
+
+<body>
+    <header class="hero-1">
+        <img class="background" src="assets/img/duotone.jpg" alt="" fetchpriority="high">
+        <div class="copy">
+            <h1>Snazzy Headphones</h1>
+            <h2>Enjoy tunes while you develop software</h2>
+            <div class="buttons">
+                <a class="button primary" href="#gallery">
+                    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 3h3l3 12h11l3-9H6"/><path d="M8 15l-1 3h13"/><circle cx="9" cy="21" r="1"/><circle cx="19" cy="21" r="1"/></svg>
+                    Order now
+                </a>
+                <a class="button secondary" href="#gallery">
+                    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
+                    Learn more
+                </a>
+            </div>
+        </div>
+    </header>
+
+
+
+    <!-- =============== Do not remove anything below this line ================= -->
+    <main id="gallery" aria-label="Hero block gallery">
+   		
+		<section class="w-full px-6 py-12 md:px-12 md:py-12 text-center">
+				<p class="text-xl">Hero Block 1 | 
+				<a href="index-2.html" class="text-blue-800 underline underline-offset-6">Hero Block 2</a> | 
+				<a href="index-3.html" class="text-blue-800 underline underline-offset-6">Hero Block 3</a> | 
+				<a href="index-4.html" class="text-blue-800 underline underline-offset-6">Hero Block 4</a> | 
+				<a href="index-5.html" class="text-blue-800 underline underline-offset-6">Hero Block 5</a></p>
+		</section>
+
+    </main>
+
+
+</body>
+</html>

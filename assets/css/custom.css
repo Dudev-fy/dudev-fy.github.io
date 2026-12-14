@@ -1,0 +1,4 @@
+/* Shared personal-site stylesheet. Store uses the Home page's system font. */
+body { font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+
+header .col-text h2, .col-1 > h3 { line-height: 1.8 }
